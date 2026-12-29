@@ -8,7 +8,8 @@ cask "kclip" do
   homepage "https://github.com/SertacOnal/kclip"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
+
   app "kclip.app"
 
   uninstall quit: "local.kclip"
