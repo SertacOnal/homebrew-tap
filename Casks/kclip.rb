@@ -1,6 +1,6 @@
 cask "kclip" do
-  version "0.1.1"
-  sha256 "58f0e9225a0f76372cc90b96f3fc60165a649ea2f09c0c49cdec73ad20a1d54d"
+  version "0.1.3"
+  sha256 "3088e41f6197894c77aa36ab8efa5d64b7b4a742dddce0cbe27c2aed82c72696"
 
   url "https://github.com/SertacOnal/kclip/releases/download/v#{version}/kclip-#{version}-arm64.zip"
   name "kclip"
